@@ -3,8 +3,8 @@
 * [[Widgets]]
 * [[Presets]]
 * Customize
- * [PatchView](CustomizePatchView)
- * [Widgets](CustomizeWidgets)
+ * [PatchView](Customize PatchView)
+ * [Widgets](Customize Widgets)
 * Contribute
- * [Tests](TestContribution)
- * [Source](SourceContribution)
+ * [Tests](Test Contribution)
+ * [Source](Source Contribution)
